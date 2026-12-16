@@ -2,7 +2,7 @@
 
 Turn English speech into a subtitled music video on Windows.
  
-[Download SpliceBeat for Windows](https://github.com/Cuby2000/SpliceBeat/releases/latest/download/SpliceBeat.zip) · [Download the demo video](https://github.com/Cuby2000/SpliceBeat/releases/latest/download/Cups-preview.mp4)
+[Download SpliceBeat for Windows](https://raw.githubusercontent.com/Cuby2000/SpliceBeat/downloads/SpliceBeat.zip) · [Download the demo video](https://raw.githubusercontent.com/Cuby2000/SpliceBeat/downloads/Cups-preview.mp4)
 
 ## Quick start
 
